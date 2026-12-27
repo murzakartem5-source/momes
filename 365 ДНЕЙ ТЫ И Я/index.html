@@ -1,0 +1,171 @@
+ 
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#210b15">
+
+    <title>Моменты.</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Фоновая атмосфера -->
+    <div class="background">
+        <div class="hearts"></div>
+        <div class="stars"></div>
+    </div>
+
+    <!-- Первый экран -->
+    <main>
+        <section class="intro">
+
+            <p class="eyebrow">
+                ОДНА ИСТОРИЯ · МНОГО МГНОВЕНИЙ
+            </p>
+
+            <h1>
+                Для вас
+                <span>двоих</span>
+            </h1>
+
+            <p class="description">
+                Некоторые моменты хочется сохранить
+                не в галерее, а в памяти.
+            </p>
+
+            <!-- Конверт -->
+            <div class="envelope" id="envelope">
+
+                <div class="letter">
+                    Эта история — из ваших моментов.
+
+                    Смотрите, вспоминайте и улыбайтесь.
+                </div>
+
+                <div class="flap"></div>
+
+                <div class="seal">✦</div>
+
+            </div>
+
+            <button id="openButton">
+                Открыть письмо
+            </button>
+
+        </section>
+    </main>
+
+    <!-- Кинематографичная заставка -->
+    <div class="film-intro" id="filmIntro">
+
+        <div class="film-glow"></div>
+
+        <p class="film-subtitle">
+            ОДНА ИСТОРИЯ ДЛЯ ДВОИХ
+        </p>
+
+        <h2>
+            Моменты.
+            <span>Ты и я.</span>
+        </h2>
+
+        <div class="film-line"></div>
+
+        <p class="film-caption">
+            История, которую хочется помнить.
+        </p>
+
+        <button id="startStory">
+            Начать историю
+        </button>
+
+    </div>
+
+    <!-- Фильм воспоминаний -->
+    <section class="memories" id="memories">
+
+        <div class="memory-header">
+
+            <p class="eyebrow">
+                НАША ИСТОРИЯ
+            </p>
+
+            <h2>
+                Мгновения,
+                <span>которые бесценны</span>
+            </h2>
+
+        </div>
+
+        <div class="memory-stage">
+
+            <img
+                id="memoryImage"
+                src=""
+                alt="Наше воспоминание"
+            >
+
+            <video
+                id="memoryVideo"
+                controls
+                playsinline
+                hidden
+            ></video>
+
+            <div
+                class="memory-caption"
+                id="memoryCaption"
+            ></div>
+
+        </div>
+
+        <div class="memory-counter" id="memoryCounter">
+            01 / 17
+        </div>
+
+        <button id="nextMemory">
+            Следующий момент
+        </button>
+
+    </section>
+<!-- ФИНАЛЬНАЯ СЦЕНА -->
+<section class="final-scene" id="finalScene">
+
+    <div class="final-stars"></div>
+
+    <div class="final-heart" id="finalHeart">❤️</div>
+
+    <div class="final-boat" id="finalBoat">⛵</div>
+
+    <div class="final-ocean">
+        <div class="ocean-wave wave-one"></div>
+        <div class="ocean-wave wave-two"></div>
+        <div class="ocean-wave wave-three"></div>
+    </div>
+
+    <div class="final-words" id="finalWords">
+        <p>И пусть наш корабль продолжает</p>
+        <h2>своё плавание по морю</h2>
+        <h1>под названием Любовь ❤️</h1>
+    </div>
+
+</section>
+    <!-- Музыка -->
+    <audio id="backgroundMusic" loop>
+        <source
+            src="media/Скриптонит - Это любовь (playmuz.com).mp3"
+            type="audio/mpeg"
+        >
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
